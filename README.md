@@ -13,8 +13,6 @@
 
 ## Interface Showcase
 
-> *Tip: Replace or supplement these static screenshots with animated GIF walkthroughs (e.g., recorded via ScreenToGif or Kap) once you customize your deployment.*
-
 | Security Command Center (`/dashboard`) | Engagements Portfolio (`/projects`) |
 | :---: | :---: |
 | ![Dashboard](docs/screenshots/01-dashboard.png) | ![Projects](docs/screenshots/02-projects.png) |
