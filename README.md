@@ -119,7 +119,7 @@ vapt-portal/
 ### 1. Clone & Configure Environment
 
 ```bash
-git clone https://github.com/<your-username>/vapt-portal.git
+git clone https://github.com/raj-jadav/VAPT-PORTAL.git
 cd vapt-portal
 cp .env.example backend/.env
 ```
